@@ -1,0 +1,1 @@
+### To get started, click the Staff link, <br>then click a writer's name to view their posts
